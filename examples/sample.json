@@ -1,0 +1,40 @@
+{
+  "days": 2,
+  "profile": "parents",
+  "daily_minutes": 240,
+  "daily_budget": 50,
+  "candidates": [
+    {
+      "name": "Illustrative garden visit",
+      "minutes": 90,
+      "transfer_minutes": 30,
+      "cost": 12,
+      "profiles": [
+        "parents",
+        "couple"
+      ],
+      "source_url": ""
+    },
+    {
+      "name": "Illustrative museum",
+      "minutes": 120,
+      "transfer_minutes": 20,
+      "cost": 20,
+      "profiles": [
+        "family",
+        "parents"
+      ],
+      "source_url": ""
+    },
+    {
+      "name": "Illustrative hike",
+      "minutes": 180,
+      "transfer_minutes": 30,
+      "cost": 5,
+      "profiles": [
+        "solo"
+      ],
+      "source_url": ""
+    }
+  ]
+}
